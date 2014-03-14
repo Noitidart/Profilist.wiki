@@ -9,6 +9,7 @@ Designed for Australis. Firefox minimum version 29.0a1
   * Pick a profile to start by default
   * Right clicking profile starts it in offline mode
   * Middle clicking starts it in safe mode
+  * Option to show profile icon at top left like Chrome
 * Should be able to edit profile name and icon right from label in panel-based menu
 * On click "Create New Profile" it should open the new profile instantly, so have one preloaded in the back or something
 
